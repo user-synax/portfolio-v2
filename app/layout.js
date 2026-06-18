@@ -52,13 +52,32 @@ export const metadata = {
             },
         ],
     },
+    icons: {
+        icon: "/favicon.ico",
+        shortcut: "/favicon.ico",
+        apple: "/apple-touch-icon.png",
+    },
+    alternates: {
+        canonical: "https://usersynax.dev",
+    },
     twitter: {
         card: "summary_large_image",
         title: "Ayush — Full-Stack Developer",
-        description: "Self-taught full-stack developer from Delhi.",
+        description:
+            "Full-stack developer building production-grade web applications with Next.js, TypeScript, PostgreSQL, and modern cloud infrastructure.",
         images: ["/og-image.png"],
     },
-    robots: { index: true, follow: true },
+    robots: {
+        index: true,
+        follow: true,
+        googleBot: {
+            index: true,
+            follow: true,
+            "max-video-preview": -1,
+            "max-image-preview": "large",
+            "max-snippet": -1,
+        },
+    },
     metadataBase: new URL("https://usersynax.dev"),
 };
 
